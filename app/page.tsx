@@ -5,7 +5,7 @@ export default function Home() {
     <main className="flex min-h-dvh items-center justify-center bg-black">
       <div className="text-center">
         <Image
-          src="https://ucarecdn.com/86e3de83-bd71-4ba0-9da7-d9d9335d8ee2/sayztransparent.png"
+          src="/sayz-transparent.png"
           alt="sayz.me logo"
           width={100}
           height={100}
