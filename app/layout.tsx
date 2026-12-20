@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
-import { inter } from '@/app/ui/fonts'
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "sayz.us",
+  title: "sayz.me",
   description: "sayz.contact",
 };
 
@@ -14,11 +13,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${inter.className} ${inter.className} antialiased`}
-      >
-        {children}
-      </body>
+      <body className="font-sans antialiased">{children}</body>
     </html>
   );
 }

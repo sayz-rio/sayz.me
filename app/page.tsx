@@ -1,28 +1,27 @@
 import Image from "next/image";
-import Link from "next/link";
 
 export default function Home() {
   return (
-    <main className="bg-black h-screen flex items-center justify-center">
-      <div className="bg-black">
-        <Image 
-        draggable="false"
-        src="https://ucarecdn.com/86e3de83-bd71-4ba0-9da7-d9d9335d8ee2/sayztransparent.png"
-        alt="sayz-transparent.png" 
-        width={100} 
-        height={100}
-        priority
-        className=" shadow shadow-[#828282] rounded-full cursor-alias" />
-        <div className="flex items-center justify-center mt-2">
-          <p className="text-white text-xl font-semibold">sayz.us</p>
-        </div>
-        <div className="flex flex-row justify-center gap-2 mt-2">
-          <Link href="https://www.facebook.com/sayz.moon" className="">
-            <Image src="/social/ic_facebook.svg" width={26} height={26} alt="facebook" className="text-white" />
-          </Link>
-          <Link href="https://github.com/sayz-rio" className="">
-            <Image src="/social/github.svg" width={24} height={24} alt="github" className="text-white" />
-          </Link>
+    <main className="flex min-h-dvh items-center justify-center bg-black">
+      <div className="text-center">
+        <Image
+          src="https://ucarecdn.com/86e3de83-bd71-4ba0-9da7-d9d9335d8ee2/sayztransparent.png"
+          alt="sayz.me logo"
+          width={100}
+          height={100}
+          preload
+          unoptimized
+          draggable={false}
+          className="mx-auto cursor-alias rounded-full shadow shadow-[#828282]"
+        />
+        <p className="mt-2 text-xl font-semibold text-white">sayz.me</p>
+        <div className="mt-2 flex justify-center gap-2">
+          <a href="https://www.facebook.com/sayz.moon" aria-label="Facebook">
+            <Image src="/social/ic_facebook.svg" width={26} height={26} alt="" />
+          </a>
+          <a href="https://github.com/sayz-rio" aria-label="GitHub">
+            <Image src="/social/ic_github.svg" width={26} height={26} alt="" />
+          </a>
         </div>
       </div>
     </main>
